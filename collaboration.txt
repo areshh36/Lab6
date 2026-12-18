@@ -1,0 +1,11 @@
+DuoQ project
+
+New feature: Voice chat
+
+Features:
+- Private voice calls
+- Group voice channels
+- Microphone mute
+- Volume control
+
+Developer: inversednine
